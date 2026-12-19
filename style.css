@@ -1,0 +1,297 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: rgb(32, 19, 19);
+    color: white;
+
+}
+
+
+
+main {
+    padding: 0rem 18rem;
+    margin-top: 10rem;
+}
+
+#heading {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 49.5px;
+    line-height: 56px;
+    font-weight: 700;
+}
+
+.firstul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.links {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15.84px;
+    font-weight: 700;
+}
+
+.links:hover {
+    color: #ffc727;
+    border-bottom: 2px solid #ffc727;
+
+}
+
+.blog a {
+    color: #ffc727;
+}
+
+.letgetstarted {
+
+    background-color: #e03131;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: 600;
+    margin: 1.5px;
+}
+
+
+.getdiv:hover {
+    border: 2px solid #e03131;
+    border-radius: 20px;
+}
+
+#parent-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13.5px 35px;
+    margin: 0;
+    width: 100%;
+    height: 70px;
+    position: fixed;
+    top: 0;
+    background-color: #201313;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+
+#parent-container li {
+
+    display: inline-block;
+    align-items: center;
+
+}
+
+
+
+a {
+    text-decoration: none;
+    color: white;
+    text-align: center 100px;
+    margin: 0;
+    padding: 0;
+
+    border-radius: 20;
+}
+
+#heading {
+
+    text-align: center;
+}
+
+#p1 {
+    font-size: 27px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 40.5px;
+}
+
+#p1 span a {
+    color: #ffc727;
+}
+
+.middle-line {
+    background-color: #615959bb;
+    height: 1px;
+    width: 100%;
+    border: none;
+
+}
+
+#buttons-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+    border: none;
+    margin: 0 auto;
+
+
+
+}
+
+
+
+#buttons-container p {
+
+    padding: 5px 10px;
+}
+
+.secondul li {
+    width: fit-content;
+    background-color: orange;
+    height: auto;
+    padding: 5px 10px;
+    list-style-type: none;
+    gap: 10px;
+    border-radius: 20px;
+    margin-right: 10px;
+}
+
+.secondul {
+    display: flex;
+
+
+}
+
+
+
+#button-p {
+    margin-right: 20px;
+
+}
+
+#container-2 {
+    display: flex;
+    align-items: center;
+}
+
+#container2 {
+
+    display: flex;
+    align-content: center;
+    padding: 0;
+    margin: 0;
+
+}
+
+h2 {
+    text-align: center;
+
+}
+
+.handp {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    margin: 4rem 0;
+    line-height: 28px;
+}
+
+#p2 {
+    font-size: 15px;
+}
+
+#p3 {
+    font-size: 15px;
+    margin: .5rem 0;
+
+}
+
+.hov3 {
+    color: #ffe7a3;
+
+}
+
+.hov3:hover {
+    color: orange;
+}
+
+#p4 {
+    font-size: 15px;
+    font-weight: 600;
+
+
+}
+
+
+
+.heading3 {
+    line-height: 2.1rem;
+    font-weight: 600;
+    font-size: 27px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hov:hover {
+    color: orange;
+
+
+}
+
+.newsletterwrapper {
+    border-bottom: 1.5px solid rgba(71, 49, 49, 0.819);
+    margin-bottom: 2rem;
+}
+.newsletter {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    background-color: #2f1c1c;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.signup {
+    font-size: 36px;
+    line-height: 36px;
+    margin-right: 3rem;
+
+}
+
+form {
+    width: 100%;
+
+}
+
+input {
+    width: 80%;
+    background-color: inherit;
+    border: none;
+    border-bottom: 1px solid white;
+
+}
+
+.email {
+    margin: 20px 0;
+}
+
+.checkoutwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.connect {
+    font-size: 15px;
+    width: 13rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.checkout {
+
+    width: 5rem;
+}
